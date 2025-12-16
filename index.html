@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sweet Cravings Cookies</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fff8f0;
+      color: #333;
+    }
+    header {
+      background-color: #c96f53;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #f2b8a0;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+    section {
+      padding: 20px;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    footer {
+      background-color: #c96f53;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+    }
+    form button {
+      background-color: #c96f53;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Sweet Cravings Cookies</h1>
+    <p>Freshly baked cookies made with love</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#products">Cookies</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <h2>Welcome</h2>
+    <p>Sweet Cravings Cookies is a small business dedicated to baking high-quality, homemade cookies using fresh ingredients. Our mission is to bring joy and sweetness to every bite.</p>
+  </section>
+
+  <section id="products">
+    <h2>Our Cookies</h2>
+    <div class="products">
+      <div class="card">
+        <h3>Chocolate Chip</h3>
+        <p>Classic cookie with rich chocolate chips.</p>
+      </div>
+      <div class="card">
+        <h3>Oatmeal Raisin</h3>
+        <p>Soft and chewy with a hint of cinnamon.</p>
+      </div>
+      <div class="card">
+        <h3>Peanut Butter</h3>
+        <p>Perfectly balanced sweet and nutty flavor.</p>
+      </div>
+      <div class="card">
+        <h3>Sugar Cookie</h3>
+        <p>Light, sweet, and topped with icing.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>Frequently Asked Questions</h2>
+    <p><strong>Do you offer custom orders?</strong><br />Yes, we accept custom cookie orders for events and parties.</p>
+    <p><strong>Are your cookies fresh?</strong><br />All cookies are baked fresh daily.</p>
+    <p><strong>Do you offer delivery?</strong><br />Yes, local delivery is available.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Have a question or want to place an order? Get in touch with us below.</p>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" rows="4"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Sweet Cravings Cookies</p>
+  </footer>
+
+</body>
+</html>
